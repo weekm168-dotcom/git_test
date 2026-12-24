@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Lasagna</h1>
+    <img src="../images/lasagna.png", height=200, width=150>
+    <h3>Description</h3>
+    <p>
+    This classic homemade lasagna layers tender pasta sheets with a rich, savory
+    Baked until golden and bubbly around the edges, it's a hearty comfort food
+    that actually tastes even better the next day.
+    tomato sauce, creamy ricotta, and plenty of melted mozzarella and Parmesan.
+    </p>
+    <h5>Ingredients:</h5>
+    <ul>
+        <li>Pasta</li>
+        <li>Sauce</li>
+        <li>Cheese</li>
+        <li>Creamy Cheese</li>
+    </ul>
+    <h5>Steps:</h5>
+    <ol>
+        <li>Preheat the oven</li>
+        <li>Prepare the sauce</li>
+        <li>Boil the pasta</li>
+        <li>Mix the creamy layer</li>
+        <li>Layer the lasagna</li>
+        <li>Bake</li>
+        <li>Rest before serving</li>
+    </ol>
+    <a href="../index.html"><p>Home</p></a>
+</body>
+</html>
