@@ -1,0 +1,6 @@
+div { font-weight: bold; color: blue; }
+.alert-text { color: red; }
+#title { background-color: yellow; }
+.subsection.header {color:blueviolet}
+.subsection#preview {color:green}
+.ancestor .contents {color:orange}
