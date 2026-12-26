@@ -1,6 +1,37 @@
-div { font-weight: bold; color: blue; }
-.alert-text { color: red; }
-#title { background-color: yellow; }
-.subsection.header {color:blueviolet}
-.subsection#preview {color:green}
-.ancestor .contents {color:orange}
+.subsection {
+  color: blue;
+}
+
+/* rule 2 */
+.main .list {
+  color: red;
+}
+#subsection {
+  color: blue;
+}
+
+/* rule 2 */
+.main .list {
+  color: red;
+}
+.list { color:black;  background-color: pink;  font-Family: Verdana, "DejaVu Sans", sans-serif; }
+.subsection { color:blue;  font: size 36px;}
+.bad { background-color: lightgreen;  font: size 24px; font-weight: bold; }
+.button .button2 { font-family: Helvetica, "Times New Roman", sans-serif;
+  font-size: 28px;}
+  button { background-color:black; color: white;}
+ .button2 { background-color:yellow;}
+.avatar.proportioned {
+  width: 300px;
+}
+
+.avatar.distorted {
+  height: 400px;
+  width: 200px;
+}
+.container .text  {
+  color:red;
+background-color:yellow;
+font-size: 20px;
+TEXT-ALIGN: center;
+}
