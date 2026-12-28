@@ -29,9 +29,12 @@
   height: 400px;
   width: 200px;
 }
-.container .text  {
-  color:red;
-background-color:yellow;
-font-size: 20px;
-TEXT-ALIGN: center;
+  .container .text {
+  color: red;
+  background-color: yellow;
+  font-size: 20px;
+  padding: 99px;
+  border: 90px solid;
+  margin: 100px;
 }
+  
