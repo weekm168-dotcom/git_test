@@ -39,7 +39,7 @@
   margin: 10px;
 }
 
-.god .good{background-color:rgb(199, 27, 27);
+.god .good{background-color:gray;
   color:aqua;
   padding: 10px;
   border: 20px;
@@ -53,4 +53,19 @@ border: 20px;
 margin: 10px;
 display:block;
 }
-  
+.document-flow {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.document-flow p {
+  background: rgb(255 84 104 / 30%);
+  border: 2px solid rgb(255 84 104);
+  padding: 10px;
+  margin: 10px;
+}
+
+.document-flow span {
+  background: white;
+  border: 1px solid black;
+}
